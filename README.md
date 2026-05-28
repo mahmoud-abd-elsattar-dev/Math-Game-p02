@@ -48,15 +48,6 @@ Math Quiz Game is an interactive command-line application that generates random 
 
 ---
 
-## 🏗️ Project Structure
-
-```
-MathQuizGame/
-│
-├── main.cpp          # Full source code
-└── README.md         # Project documentation
-```
-
 ### Key Components
 
 | Component | Description |
