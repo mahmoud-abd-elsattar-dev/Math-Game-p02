@@ -1,0 +1,34 @@
+# Visual Studio specific
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.obj
+
+# Debug and Release folders
+Debug/
+Release/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Other auto-generated files
+*.dbmdl
+*.jfm
+
+ *.vcxproj
+ MathGame.vcxproj.filters
+ *.htm
